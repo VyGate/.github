@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="VyGate: Payment orchestration and immutable double-entry ledger for PSPs">
+  <defs>
+    <clipPath id="canvas-clip">
+      <rect x="0.5" y="0.5" width="1279" height="319" rx="16" ry="16"/>
+    </clipPath>
+    <pattern id="grid-light" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#e6e2d8" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="vignette-light" cx="28%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#f4f2ec" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f4f2ec" stop-opacity="0.72"/>
+    </radialGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d1f17" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#canvas-clip)">
+    <rect width="1280" height="320" fill="#f4f2ec"/>
+    <rect width="1280" height="320" fill="url(#grid-light)"/>
+    <rect width="1280" height="320" fill="url(#vignette-light)"/>
+
+    <!-- Left Zone: Brand Lockup -->
+    <g transform="translate(56, 48)">
+      <rect width="40" height="40" rx="9" fill="#0a5e3e"/>
+      <g transform="scale(0.625)">
+        <path d="m14 22 8 20 8-20m20 2-7-2-7 4-2 7 2 6 6 3 8-3v-7h-8" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="52" y="27" font-family="Instrument Sans, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#0d1f17">VyGate</text>
+
+      <!-- Pill badge -->
+      <rect x="148" y="6" width="186" height="28" rx="14" fill="#ffffff" stroke="#e0ddd2" stroke-width="1"/>
+      <circle cx="164" cy="20" r="3.5" fill="#d4a23a"/>
+      <text x="175" y="24" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#0d1f17">LEDGER-FIRST PSP CORE</text>
+    </g>
+
+    <!-- Left Zone: Headline -->
+    <text x="56" y="148" font-family="Bricolage Grotesque, Instrument Sans, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.1" fill="#0d1f17">Payments for PSPs,</text>
+    <text x="56" y="198" font-family="Bricolage Grotesque, Instrument Sans, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.1" fill="#0d1f17">with books that always <tspan fill="#0a5e3e">balance</tspan></text>
+
+    <!-- Left Zone: Capability Rail -->
+    <text x="56" y="258" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#5e6e64">Double-entry  ·  Multi-acquirer cascades  ·  White-label checkout  ·  IFRS close</text>
+
+    <!-- Right Zone: Dark Ledger Terminal Card -->
+    <g filter="url(#card-shadow)" transform="translate(748, 38)">
+      <rect width="476" height="244" rx="14" fill="#101c17" stroke="#22332b" stroke-width="1"/>
+
+      <!-- Header -->
+      <circle cx="24" cy="28" r="4" fill="#22c55e"/>
+      <text x="36" y="32" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.7" fill="#8fa398">LEDGER · TRIAL BALANCE</text>
+      <rect x="378" y="16" width="76" height="24" rx="12" fill="#142b20" stroke="#224735" stroke-width="1"/>
+      <text x="416" y="32" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#69c28a">✓ Δ 0.00</text>
+      <line x1="20" y1="50" x2="456" y2="50" stroke="#1e2f27" stroke-width="1"/>
+
+      <!-- Totals -->
+      <text x="20" y="72" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8fa398">Σ DEBIT</text>
+      <text x="20" y="90" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e8efe9">4,823,117.42 USD</text>
+      <text x="248" y="72" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8fa398">Σ CREDIT</text>
+      <text x="248" y="90" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e8efe9">4,823,117.42 USD</text>
+      <line x1="20" y1="106" x2="456" y2="106" stroke="#1e2f27" stroke-width="1"/>
+
+      <!-- Journal Rows -->
+      <text x="20" y="130" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#69c28a">payment.captured</text>
+      <text x="150" y="130" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8fa398">Dr gw_recv → Cr merch_pay</text>
+      <text x="456" y="130" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#e8efe9">1,500.00</text>
+
+      <text x="20" y="156" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#69c28a">fee.charged</text>
+      <text x="150" y="156" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8fa398">Dr merch_pay → Cr fee_rev</text>
+      <text x="456" y="156" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#e8efe9">37.50</text>
+
+      <text x="20" y="182" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#69c28a">cost.accrued</text>
+      <text x="150" y="182" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8fa398">Dr gw_cost → Cr gw_pay</text>
+      <text x="456" y="182" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#e8efe9">8.42</text>
+
+      <!-- Footer -->
+      <line x1="20" y1="202" x2="456" y2="202" stroke="#1e2f27" stroke-width="1"/>
+      <text x="20" y="224" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8fa398">hash chain: 9c1e... → 7a2b... → anchor</text>
+      <text x="456" y="224" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#69c28a">verified</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" ry="16" fill="none" stroke="#e0ddd2" stroke-width="1"/>
+</svg>
