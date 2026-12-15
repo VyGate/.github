@@ -23,6 +23,14 @@
 
 ---
 
+## Public Repositories
+
+| Repository | Purpose |
+| --- | --- |
+| [`vygate-js`](https://github.com/VyGate/vygate-js) | Official JS/TS loader (`@vygate/js`) for SAQ A Embedded Checkout iframes and Checkout Kit Card Fields. |
+
+---
+
 ## Integration Modes
 
 | Mode | Surface | UI Ownership | PCI Isolation Posture |
