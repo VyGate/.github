@@ -10,6 +10,10 @@
       <stop offset="0%" stop-color="#0a1410" stop-opacity="0"/>
       <stop offset="100%" stop-color="#0a1410" stop-opacity="0.72"/>
     </radialGradient>
+    <mask id="vg-interlock-dark">
+      <rect width="100" height="100" fill="#ffffff"/>
+      <polygon points="35.0,73.0 52.6,36.8 62.6,36.8 45.2,73.0" fill="#000000"/>
+    </mask>
   </defs>
 
   <g clip-path="url(#canvas-clip-dark)">
@@ -20,8 +24,11 @@
     <!-- Left Zone: Brand Lockup -->
     <g transform="translate(56, 48)">
       <rect width="40" height="40" rx="9" fill="#0a5e3e"/>
-      <g transform="scale(0.625)">
-        <path d="m14 22 8 20 8-20m20 2-7-2-7 4-2 7 2 6 6 3 8-3v-7h-8" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="scale(0.4)">
+        <g mask="url(#vg-interlock-dark)" fill="#ffffff">
+          <path d="M 78.6,40.2 A 21,21 0 1 0 81,50 L 81,47.2 L 59.5,47.2 L 59.5,52.8 L 75.1,52.8 A 15.4,15.4 0 1 1 72.7,40.2 Z"/>
+        </g>
+        <path d="M 19.5,29.5 L 26.2,29.5 L 40.5,62.4 L 53.9,36.8 L 59.9,36.8 L 43.5,70.5 L 37.5,70.5 Z" fill="#ffffff"/>
       </g>
       <text x="52" y="27" font-family="Instrument Sans, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#e8efe9">VyGate</text>
 
